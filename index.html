@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Managment System</title>
+    <link rel="shortcut icon" href="imgs/7656399.png" type="image/x-icon">
+    <!-------------------------BOOTSTRAP------------------------->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-------------------------STYLE------------------------->
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/media.css">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <!-------------------------FONTS------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-------------------------ICONS------------------------->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> -->
+</head>
+<body class="">
+
+    <div class=" vh-100 overflow-auto">
+        <div class="title text-center p-4 w-100 align-content-center" id="title">
+            <h1>Store Managment System</h1>
+        </div>
+        <div class="d-flex justify-content-around flex-lg-row flex-column overflow-hidden">
+            <section class="w-lg-50 mt-0 p-3">
+                <div class="form">
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="productName" placeholder="Product Name" oninput="validation(this)">
+                        <label for="productName">Product Name </label>
+                    </div>
+                        <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="productPrice" placeholder="Product Price" oninput="validation(this)">
+                        <label for="productPrice">Product Price</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="productCategory" placeholder="Product Category" oninput="validation(this)">
+                        <label for="productCategory">Product Category</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="productDesc" placeholder="Product Desc" oninput="validation(this)">
+                        <label for="productDesc">Product Desc</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="file" class="form-control" id="productImage" placeholder="Product Image" oninput="validation(this)">
+                        <label for="productImage">Product Image</label>
+                    </div>
+                    <button id="addProductBtn" class="btn btn-primary" onclick="ADDProduct()">ADD Product</button>
+                    <button id="saveProductBtn" class="btn btn-warning d-none" onclick="saveChanges()">Save</button>
+                </div>
+            </section >
+            <section class="w-lg-50 mt-0 p-3 ">
+                <div>
+                    <div class="form-floating mb-4">
+                    <input type="text" class="form-control" id="Search" placeholder="Search" oninput="searchProducts()">
+                    <label for="Search">Search</label>
+                    
+                    </div>
+                </div>
+                <div class="row g-3 overflow-y-scroll" id="container">
+                    
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="JS/index.js"></script>
+</body>
+</html>

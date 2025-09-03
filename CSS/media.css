@@ -1,0 +1,11 @@
+@media(min-width:992px){
+    .row{
+        height: 445px;
+        .card{
+            height: 430px;
+        }
+    }    
+    .w-lg-50{
+        width: 50%;
+    }
+}
